@@ -7,7 +7,6 @@ Symbol,Company Name,ISIN Code,Series
 3PLAND,3P Land Holdings Limited,INE105C01023,EQ
 5PAISA,5Paisa Capital Limited,INE618L01018,EQ
 63MOONS,63 moons technologies limited,INE111B01023,EQ
-A2ZINFRA,A2Z Infra Engineering Limited,INE619I01012,EQ
 AAATECH,AAA Technologies Limited,INE0D0U01013,EQ
 AADHARHFC,Aadhar Housing Finance Limited,INE883F01010,EQ
 AAKASH,Aakash Exploration Services Limited,INE087Z01024,EQ
@@ -159,7 +158,6 @@ APOLSINHOT,Apollo Sindoori Hotels Limited,INE451F01024,EQ
 APOORVA,Apoorva Leasing Finance and Investment Company Limited,INE217S01014,EQ
 APTECHT,Aptech Limited,INE266F01018,EQ
 APTUS,Aptus Value Housing Finance India Limited,INE852O01025,EQ
-AQYLON,Aqylon Nexus Limited,INE416A01051,EQ
 ARCHIDPLY,Archidply Industries Limited,INE877I01016,EQ
 ARCHIES,Archies Limited,INE731A01020,EQ
 ARCIL,Asset Reconstruction Company (India) Limited,INE148G01016,EQ
@@ -487,7 +485,6 @@ CRAVATEX,Cravatex Limited,INE145E01017,EQ
 CREATIVEYE,Creative Eye Limited,INE230B01021,EQ
 CREDITACC,CREDITACCESS GRAMEEN LIMITED,INE741K01010,EQ
 CREST,Crest Ventures Limited,INE559D01011,EQ
-CRESTO,CRESTO TECHNO LIMITED,INE203Y01012,EQ
 CRISIL,Crisil Limited,INE007A01025,EQ
 CRIZAC,Crizac Limited,INE0S4R01014,EQ
 CROMPTON,Crompton Greaves Consumer Electricals Limited,INE299U01018,EQ
@@ -578,7 +575,6 @@ DNAMEDIA,Diligent Media Corporation Limited,INE016M01021,EQ
 DODLA,Dodla Dairy Limited,INE021O01019,EQ
 DOLATALGO,Dolat Algotech Limited,INE966A01022,EQ
 DOLLAR,Dollar Industries Limited,INE325C01035,EQ
-DOLLEX,Dollex Agrotech Limited,INE0JHH01011,EQ
 DOLPHIN,Dolphin Offshore Enterprises (India) Limited,INE920A01037,EQ
 DOMS,DOMS Industries Limited,INE321T01012,EQ
 DONEAR,Donear Industries Limited,INE668D01028,EQ
@@ -640,6 +636,7 @@ EMPIND,Empire Industries Limited,INE515H01014,EQ
 EMPOWER,Empower India Limited,INE507F01023,EQ
 EMSLIMITED,EMS Limited,INE0OV601013,EQ
 EMUDHRA,eMudhra Limited,INE01QM01018,EQ
+ENCUBE,Encube Ethicals Limited,INE302V01026,EQ
 ENDURANCE,Endurance Technologies Limited,INE913H01037,EQ
 ENERGYDEV,Energy Development Company Limited,INE306C01019,EQ
 ENGINERSIN,Engineers India Limited,INE510A01028,EQ
@@ -843,7 +840,6 @@ GVPTECH,GVP Infotech Limited,INE382T01030,EQ
 GVT&D,GE Vernova T&D India Limited,INE200A01026,EQ
 GYFTR,Gyftr Limited,INE724A01017,EQ
 HAL,Hindustan Aeronautics Limited,INE066F01020,EQ
-HALDER,Halder Venture Limited,INE115S01010,EQ
 HALDYNGL,Haldyn Glass Limited,INE506D01020,EQ
 HAPPSTMNDS,Happiest Minds Technologies Limited,INE419U01012,EQ
 HAPPYFORGE,Happy Forgings Limited,INE330T01021,EQ
@@ -1123,7 +1119,7 @@ KANCOTEA,Kanco Tea & Industries Limited,INE398L01017,EQ
 KANOHAR,Kanohar Electricals Limited,INE877D01025,EQ
 KANPRPLA,Kanpur Plastipack Limited,INE694E01014,EQ
 KANSAINER,Kansai Nerolac Paints Limited,INE531A01024,EQ
-KAPSTON,Kapston Services Limited,INE542Z01028,EQ
+KAPSTON,Kapston Services Limited,INE542Z01036,EQ
 KARAMTARA,Karamtara Engineering Limited,INE590T01012,EQ
 KARMAENG,Karma Energy Limited,INE725L01011,EQ
 KARURVYSYA,Karur Vysya Bank Limited,INE036D01028,EQ
@@ -1167,7 +1163,6 @@ KKCL,Kewal Kiran Clothing Limited,INE401H01017,EQ
 KLBRENG-B,Kilburn Engineering Limited,INE338F01015,EQ
 KMCSHIL,K M C Speciality Hospitals (India) Limited,INE879K01018,EQ
 KMEW,Knowledge Marine & Engineering Works Limited,INE0CJD01037,EQ
-KMSUGAR,K.M.Sugar Mills Limited,INE157H01023,EQ
 KNACK,Knack Packaging Limited,INE17QZ01016,EQ
 KNAGRI,KN Agri Resources Limited,INE0KNW01016,EQ
 KNRCON,KNR Constructions Limited,INE634I01029,EQ
@@ -1561,7 +1556,6 @@ ORIENTTECH,Orient Technologies Limited,INE0PPK01015,EQ
 ORIRAIL,Oriental Rail Infrastructure Limited,INE457G01029,EQ
 ORISSAMINE,The Orissa Minerals Development Company Limited,INE725E01024,EQ
 ORKLAINDIA,Orkla India Limited,INE16NZ01023,EQ
-ORTINGLOBE,ORTIN GLOBAL LIMITED,INE749B01020,EQ
 OSWALAGRO,Oswal Agro Mills Limited,INE142A01012,EQ
 OSWALGREEN,Oswal Greentech Limited,INE143A01010,EQ
 OSWALPUMPS,Oswal Pumps Limited,INE0BYP01024,EQ
@@ -1984,6 +1978,7 @@ SIS,SIS LIMITED,INE285J01028,EQ
 SIYSIL,Siyaram Silk Mills Limited,INE076B01028,EQ
 SJS,S.J.S. Enterprises Limited,INE284S01014,EQ
 SJVN,SJVN Limited,INE002L01015,EQ
+SKCIL,Shri Keshav Cements and Infra Limited,INE260E01014,EQ
 SKFINDIA,SKF India Limited,INE640A01023,EQ
 SKFINDUS,SKF India (Industrial) Limited,INE2J8701016,EQ
 SKIPPER,Skipper Limited,INE439E01022,EQ
@@ -2014,7 +2009,7 @@ SONATSOFTW,Sonata Software Limited,INE269A01021,EQ
 SOTL,Savita Oil Technologies Limited,INE035D01020,EQ
 SOUTHBANK,The South Indian Bank Limited,INE683A01023,EQ
 SOUTHWEST,South West Pinnacle Exploration Limited,INE980Y01015,EQ
-SPAL,S. P. Apparels Limited,INE212I01016,EQ
+SPAL,S. P. Apparels Limited,INE212I01024,EQ
 SPANDANA,Spandana Sphoorty Financial Limited,INE572J01011,EQ
 SPARC,Sun Pharma Advanced Research Company Limited,INE232I01014,EQ
 SPCENET,Spacenet Enterprises India Limited,INE970N01027,EQ
@@ -2207,7 +2202,6 @@ TMCV,Tata Motors Limited,INE1TAE01010,EQ
 TMPV,Tata Motors Passenger Vehicles Limited,INE155A01022,EQ
 TNPETRO,Tamilnadu PetroProducts Limited,INE148A01019,EQ
 TNPL,Tamil Nadu Newsprint & Papers Limited,INE107A01015,EQ
-TOKYOPLAST,Tokyo Plast International Limited,INE932C01012,EQ
 TOLINS,Tolins Tyres Limited,INE0RWQ01014,EQ
 TONBO,Tonbo Imaging India Limited,INE0LDG01026,EQ
 TORNTPHARM,Torrent Pharmaceuticals Limited,INE685A01028,EQ
@@ -2232,7 +2226,6 @@ TRITONV,Triton Valves Limited,INE440G01017,EQ
 TRITURBINE,Triveni Turbine Limited,INE152M01016,EQ
 TRIVENI,Triveni Engineering & Industries Limited,INE256C01024,EQ
 TRIVENIPT,Triveni Power Transmission Limited,INE2WKE01011,EQ
-TRU,TruCap Finance Limited,INE615R01029,EQ
 TRUALT,TruAlt Bioenergy Limited,INE0MWH01014,EQ
 TSFINV,TSF INVESTMENTS LIMITED,INE202Z01029,EQ
 TTKHLTCARE,TTK Healthcare Limited,INE910C01018,EQ
