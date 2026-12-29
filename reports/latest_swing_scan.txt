@@ -1,11 +1,11 @@
 ==============================================================================
   INDIAN SWING TRADE FINDER — TWO BEST OF THE WEEK
 ==============================================================================
-  Scan time : 2026-12-29 04:18 IST
+  Scan time : 2026-12-30 01:44 IST
   Mode      : WEEKLY SWING (hold 5-10 trading days)
   Nifty bias: NEUTRAL
   Nifty     : day +0.00% | week +0.00% | below 21 EMA
-  Universe  : 2470/2470 scanned | filtered 2432
+  Universe  : 2470/2470 scanned | filtered 2434
 
   NO SWING TRADES THIS WEEK — stay in cash.
 ==============================================================================
